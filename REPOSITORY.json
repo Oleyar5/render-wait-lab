@@ -1,0 +1,10 @@
+{
+  "name": "render-wait-lab",
+  "description": "Compare bounded fixed-delay and selector-wait strategies against explicit page observations, with original fixtures and inspectable browser reports.",
+  "topics": [
+    "playwright",
+    "nodejs",
+    "browser-testing",
+    "web-automation"
+  ]
+}

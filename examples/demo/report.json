@@ -1,0 +1,43 @@
+{
+  "mode": "demo",
+  "observations": [
+    {
+      "source_url": "http://127.0.0.1:53519/fixture",
+      "http_status": 200,
+      "strategy": "fixed-short",
+      "type": "fixed",
+      "wait_outcome": "fixed_delay_elapsed",
+      "observed_items": 0,
+      "ready_marker_present": false
+    },
+    {
+      "source_url": "http://127.0.0.1:53519/fixture",
+      "http_status": 200,
+      "strategy": "ready-selector",
+      "type": "selector",
+      "wait_outcome": "selector_visible",
+      "observed_items": 3,
+      "ready_marker_present": true
+    },
+    {
+      "source_url": "http://127.0.0.1:53519/fixture",
+      "http_status": 200,
+      "strategy": "missing-selector",
+      "type": "selector",
+      "wait_outcome": "wait_failed",
+      "observed_items": 0,
+      "ready_marker_present": false
+    }
+  ],
+  "summary": {
+    "observations": 3,
+    "ready_observations": 1,
+    "wait_failures": 1
+  },
+  "lifecycle": {
+    "mode": "demo",
+    "browser_disconnected": true,
+    "session_stop": "not_applicable"
+  },
+  "scope": "One observation after each strategy on a fresh context. Item/marker observations are fixture-specific and do not establish complete rendering or performance."
+}

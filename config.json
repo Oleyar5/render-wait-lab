@@ -1,0 +1,26 @@
+{
+  "targets": [
+    "https://example.com/"
+  ],
+  "item_selector": "#results li",
+  "ready_attribute_selector": "#results[data-ready=\"true\"]",
+  "strategies": [
+    {
+      "name": "fixed-short",
+      "type": "fixed",
+      "milliseconds": 50
+    },
+    {
+      "name": "ready-selector",
+      "type": "selector",
+      "selector": "#results[data-ready=\"true\"]",
+      "timeout_ms": 3000
+    },
+    {
+      "name": "missing-selector",
+      "type": "selector",
+      "selector": "#never-appears",
+      "timeout_ms": 100
+    }
+  ]
+}
